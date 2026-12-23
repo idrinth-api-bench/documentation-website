@@ -54,9 +54,6 @@ socials:
   open-sauced:
     title: "@idrinth-api-bench/framework projects en OpenSauced"
     alt: "OpenSauced"
-  reddit:
-    title: "@idrinth-api-bench/framework en Reddit"
-    alt: "Reddit"
 
 code-of-conduct:
   meta:

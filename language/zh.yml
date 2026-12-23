@@ -1,0 +1,595 @@
+nav:
+  home: "首页"
+  imprint: "法律声明"
+  sponsors: "赞助者"
+  contributors: "贡献者"
+  support: "支持"
+  contributing: "参与贡献"
+  license: "许可证"
+  autowiring: "自动注入"
+  middlewares: "中间件"
+  results: "结果"
+  usage: "用法"
+  logging: "日志"
+  storage: "存储"
+  routes: "路由"
+  quick-start: "快速开始"
+  faq: "常见问题"
+  code-of-conduct: "行为准则"
+  tools: "工具"
+
+socials:
+  npm:
+    title0: "NPMJS 上的 @idrinth-api-bench/framework"
+    text0: "@idrinth-api-bench/framework"
+    title1: "NPMJS 上的 @idrinth-api-bench/cli"
+    text1: "@idrinth-api-bench/cli"
+    alt: "NPM"
+  docker:
+    title0: "DockerHub 上的 idrinth/api-bench-gitlab-runner"
+    text0: "Gitlab Runner"
+    title1: "DockerHub 上的 idrinth/api-bench-gitea-action"
+    text1: "Gitea Action"
+    title2: "DockerHub 上的 idrinth/api-bench"
+    text2: "Pure Alpine"
+    title3: "DockerHub 上的 idrinth/api-bench-history-microservice"
+    text3: "历史微服务"
+    title4: "DockerHub 上的 idrinth/api-bench-history-website"
+    text4: "历史网站"
+    alt: "DockerHub"
+  github:
+    title: "GitHub 上的 idrinth/api-bench"
+    alt: "GitHub"
+  medium:
+    title: "Medium 上的 idrinth-api-bench"
+    alt: "Medium"
+  youtube:
+    title: "YouTube 上的 idrinth-api-bench"
+    alt: "YouTube"
+  slack:
+    title: "Slack 上的 @idrinth-api-bench/framework"
+    alt: "Slack"
+  linkedin:
+    title: "LinkedIn 上的 @idrinth-api-bench/framework"
+    alt: "LinkedIn"
+    title0: "@idrinth-api-bench 用户与维护者群组"
+    text0: "用户组"
+    title1: "idrinth-api-bench 组织"
+    text1: "IAB 组织"
+  open-sauced:
+    title: "OpenSauced 上的 @idrinth-api-bench/framework 项目"
+    alt: "OpenSauced"
+  dailydev:
+    title: "daily.dev 上的 @idrinth-api-bench/framework"
+    alt: "daily.dev"
+  x:
+    title: "X/Twitter 上的 @IdrinthAPIBench"
+    alt: "X/Twitter"
+
+code-of-conduct:
+  meta:
+    title: "行为准则"
+    description: "@idrinth-api-bench/framework 的贡献者行为准则"
+
+home:
+  meta:
+    title: "首页"
+    description: "欢迎查阅 @idrinth-api-bench/framework 框架文档"
+  title: "这个项目是做什么的？"
+  what: "本项目提供了一个 API 性能测量与监控框架，致力于在保持易于扩展和配置的同时，尽可能提供最佳的开发者体验。"
+  why: "它可以帮助你快速、简单地发现代码中的性能变化。"
+  calendar: "活动"
+  demo:
+    youtube: "2.7.4 版本演示"
+  benchmark:
+    title: "为什么要使用基准测试运行器？"
+    microservices: "随着转向微服务架构，API 数量不断增加，我们需要一种方法来判断某个服务响应时间的变化是否与代码改动有关。"
+    purpose: "为此，使用可重复请求、带有适量检查的固定负载似乎是最有用的方式。"
+  load-test:
+    title: "为什么要使用负载测试运行器？"
+    microservices: "为了规划和扩容，我们需要知道在给定数量的微服务实例下能够承载多少用户。"
+    purpose: "为此，使用可重复请求、检查较少的逐步增长的负载似乎是最有用的方式。"
+  content-test:
+    title: "为什么要使用内容测试运行器？"
+    microservices: "随着 API 数量激增，我们需要尽可能快速、省力地对它们进行测试。"
+    purpose: "为此，使用包含大量检查的可重复请求似乎是最有用的方式。"
+  libraries:
+    title: "关于现有库"
+    description: "其他工具要么已经很久没有更新，要么没有为 TypeScript 提供类型定义。因此，在那些更好的静态代码检查能极大提升开发速度的项目中，这些工具就显得不那么理想。"
+    reusability: "使用该框架的一大好处是，只需编写一次路由定义，就可以在所有需要的测试类型中复用。"
+    threading: "此外，该工具将校验线程与实际处理请求的线程分开，以尽量减少复杂校验或庞大响应体对数据收集的影响。"
+
+youtube:
+  on: "在 YouTube 上观看视频"
+  content: "观看更多相关内容"
+  player: "YouTube 视频播放器"
+
+faq:
+  meta:
+    title: "常见问题"
+    description: "@idrinth-api-bench/framework 的常见问题"
+  title: "常见问题"
+  description: "如果你的问题还没有得到解答，可以前往 Slack、LinkedIn 或 GitHub 留言，我们会尽快处理。"
+  questions:
+    title_1: "什么是基准测试？"
+    description_1: "基准测试是参照既定的最佳实践来衡量软件性能的过程。"
+    title_2: "什么是负载测试？"
+    description_2: "负载测试用于评估系统在峰值或预期负载条件下的行为。"
+    title_3: "编写一个测试需要多长时间？"
+    description_3: "编写测试平均需要 2-3 分钟。对于初学者，大约需要 15 分钟。"
+    title_4: "完成设置需要多长时间？"
+    description_4: "按照快速开始操作，只需几分钟！"
+    title_5: "这个项目已经用于生产环境了吗？"
+    description_5: "是的，它在其生命周期的大部分时间里都已被用于生产环境。"
+    title_6: "有额外的学习资料吗？"
+    description_6: "目前还没有，不过正在积极制作中。"
+    title_7: "这个框架可以免费使用吗？"
+    description_7: "是的，完全免费。甚至通过 GitHub 获得支持也是免费的。"
+    title_8: "公共支持的响应速度有多快？"
+    description_8: "我们力争在 24 小时内回应，最迟不超过 48 小时。"
+
+imprint:
+  meta:
+    title: "法律声明"
+    description: "本网站的法律声明与隐私说明"
+
+sponsors:
+  meta:
+    title: "赞助者 | 参与贡献"
+    description: "以下企业和公司通过提供时间、资金或必要工具赞助 api-bench 的开发。"
+  title: "赞助者"
+  now: "当前（持续中）"
+  former:
+    title: "往期赞助者"
+    description: "这些公司曾是赞助者，并在过去提供过帮助。"
+  description: "以下企业和公司支持 @idrinth-api-bench/framework 的开发，即他们为开发提供时间、资金或必要工具。"
+  bjoernbuettner:
+    intro: "Björn Büttner 是一家位于德国的企业，提供 Web 领域的定制开发与托管服务。此外还提供一些培训和咨询服务，其中也包括使用本项目进行性能监控。"
+    sponsoring: "该企业通过免费托管本文档站点并提供域名来支持本项目。"
+  jungwild:
+    intro: "jungwild 是一家位于德国的招聘机构，使用该框架测试他们自己的 API。"
+    sponsoring: "该机构会投入一些时间，在发布前测试和改进框架的改动。"
+
+contributors:
+  meta:
+    title: "贡献者 | 参与贡献"
+    description: "正是这些人让这个网站和框架有了今天的样子。"
+  title: "贡献者"
+  description: "衷心感谢每一位做出贡献的人。下面列出的是贡献代码的人，但其他贡献同样宝贵。"
+  code_contributors: "代码贡献者"
+  none_code_contributors: "非代码贡献者"
+
+support:
+  meta:
+    title: "支持"
+    description: "@idrinth-api-bench/framework 框架的支持选项。"
+  title: "支持"
+  description: "无论你是谁，都可以通过 GitHub issue 和 discussion 获得支持。支持响应时间取决于志愿者的可用时间，因此可能需要一两天。"
+  commercial:
+    title: "商业支持"
+    description: "如果你的闭源软件需要支持，而上述方式无法满足需求，Björn Büttner 还以商业方式提供付费支持。可以通过以下方式联系该企业："
+  training:
+    title: "专业培训"
+    description: "Björn Büttner 以商业方式为组织提供培训。有关价格和排期，请通过以下方式联系该企业："
+
+404:
+  meta:
+    title: "404 未找到"
+    description: "你请求的页面未找到"
+  title: "404 未找到"
+  description: "很遗憾，你输入的 URL 找不到对应页面。"
+
+contributing:
+  meta:
+    title: "参与贡献"
+    description: "@idrinth-api-bench/framework 框架的贡献指南"
+  title: "贡献指南"
+  description: "欢迎任何形式的贡献。"
+  youtube: "YouTube 上的结构概览"
+  structure:
+    title: "项目结构"
+    description: "该项目是一个由多个仓库组成的组织，例如 documentation-website、framework、history-microservice、CLI、mindmap、history-website。你可以在对应文件夹的 readme 中找到针对该部分的更详细说明。"
+  issues:
+    title: "Issue"
+    description: "任何想法和 bug 报告都算作贡献。它们不仅能帮助改进代码库，也能帮助其他人更好地使用这个框架。请尽量遵循预定义的 issue 类型格式，以便感兴趣的人更容易筛选和处理。"
+  code:
+    title: "代码"
+    style: "代码风格指南由 eslint 提供。请尽量让代码易于阅读，因为代码被阅读的次数远多于被修改的次数。"
+    breaking: "在添加功能时，请记住只有在绝对必要时才破坏现有接口、入口点和功能。"
+    picking:
+      title: "选择合适的 issue"
+      labels: "适合相对较新编程者的 issue 会标记为 `Good first issue`，标记为 `help wanted` 的 issue 则需要对该项目有更多了解。"
+      project: "在 issue 中，右侧可以找到项目信息，展开后会显示关于规模、难度、优先级和主要受影响项目部分的进一步估计"
+    workflow:
+      title: "贡献流程"
+      list_item_1: "fork 仓库"
+      list_item_2: "在 issue 中说明你正在处理它（随后它会被分配给你几周）"
+      list_item_3: "从 the-one 分支创建功能分支（issue-xxx-does-something）"
+      list_item_4: "创建草稿 pull request"
+      list_item_5: "在描述中注明 fixes #xxx"
+      list_item_6: "在分支上进行修改"
+      list_item_7: "检查所有 actions 是否通过"
+      list_item_8: "标记为可供 review"
+      list_item_9: "等待改动被 review"
+      list_item_10: "如果 review 通过则合并，否则修复后再次提交 review"
+    translation:
+      title: "翻译"
+      setup: "如果你想测试翻译，项目根目录提供了自动重建功能："
+      path: "各语言的翻译文件位于对应项目文件夹中。"
+      example: "示例："
+      youtube: "YouTube 翻译教程"
+    mindmap:
+      title: "思维导图"
+      youtube: "思维导图 YouTube 短视频教程"
+      introduction: "欢迎为思维导图做出贡献。思维导图根据 /mindmap 中的 data.yml 构建，并遵循以下 schema："
+      nodes: "为了显示节点，它们必须具有 text 属性。还可以包含 URL、description 和子节点。"
+    tests:
+      title: "测试"
+      description: "期望为新代码编写测试，同时也欢迎为旧代码添加测试或改进现有测试。目标是通过静态分析、单元测试和集成测试发现大多数问题。"
+      manual:
+        title: "手动测试"
+        description: "要进行手动测试，可以在源码文件夹中运行 'npm run coai'，它会自动检出并安装测试所需的所有文件。"
+      locally:
+        title: "本地运行测试"
+        description: "要查看可用的 CI 任务及其在本地运行的对应命令，可以在源码文件夹中运行 'npm run local'。这对于在提交改动前测试特定的 CI 任务特别有用。"
+    naming:
+      title: "命名约定"
+      list_item_1: "变量和函数使用 camelCase"
+      list_item_2: "常量使用 UPPER_SNAKE_CASE"
+      list_item_3: "接口和类使用 PascalCase"
+      list_item_4: "文件名使用 kebab-case"
+    requirements:
+      title: "环境要求"
+      node: "需要安装最近两个 Node 版本之一。"
+      os: "支持的操作系统：Linux、Windows 和 macOS。"
+    setup:
+      title: "安装配置"
+      description: "运行以下命令来创建完整项目："
+    commits:
+      title: "提交信息规范"
+      preface: "*本规范受 Angular 提交信息指南启发。"
+      introduction: "以下是 api-bench 的 Git 提交信息格式规则。这种格式有助于构建更易读的提交历史。"
+      parts: "每条提交信息由标题、正文和页脚组成。"
+      header:
+        title: "提交信息标题"
+        format: "标题必须遵循以下格式："
+        description: "标题是必填项，并且应符合提交信息标题格式。"
+        type:
+          title: "类型"
+          description: "支持的类型列表："
+          list_item_1: "build：影响构建系统或外部依赖的改动"
+          list_item_2: "ci：CI 配置文件和脚本的改动"
+          list_item_3: "docs：文档改动"
+          list_item_4: "feature：新功能"
+          list_item_5: "fix：bug 修复"
+          list_item_6: "perf：提升性能的代码改动"
+          list_item_7: "refactor：既不修复 bug 也不添加功能的代码改动"
+          list_item_8: "test：添加缺失的测试或修正现有测试"
+        scope:
+          title: "范围"
+          description: "范围应为项目受影响部分的名称。支持的范围列表："
+          list_item_1: "framework"
+          list_item_2: "website"
+          list_item_3: "history-microservice"
+          list_item_4: "history-website"
+          list_item_5: "dockerfiles"
+          list_item_6: "examples"
+        summary:
+          title: "摘要"
+          description: "摘要字段应简洁地描述本次改动。"
+          list_item_1: "使用祈使句、现在时"
+          list_item_2: "首字母不要大写"
+          list_item_3: "末尾不加句号 (.)"
+      body:
+        title: "提交信息正文"
+        description: "所有提交都必须包含正文。正文应符合提交信息正文格式。"
+        content: "提交信息正文应解释*为什么*要进行这次改动。你可以对比改动前后的行为，以说明这次改动的影响。"
+        time: "与摘要一样，使用祈使句、现在时。"
+      footer:
+        title: "提交信息页脚"
+        description: "页脚是可选的。提交信息页脚格式说明了页脚的用途及其必须遵循的结构。"
+        content: "页脚可以包含有关破坏性变更和弃用的信息，也是引用本次提交关闭或相关的 GitHub issue 及其他 pull request 的地方。"
+        breaking: "如果是破坏性变更或弃用，该部分应分别以 'BREAKING CHANGE:' 或 'DEPRECATED: ' 开头，后跟描述。例如："
+      complete:
+        title: "完整提交示例"
+        description: "下面是一条正确提交信息的完整示例："
+      reverts:
+        title: "回滚提交"
+        description: "如果该提交回滚了之前的提交，它应以 'revert:' 开头，后跟被回滚提交的标题。"
+        content: "提交信息正文应包含："
+        list_item_1: "被回滚提交的 ID，格式如下：`This reverts commit <SHA>`"
+        list_item_2: "对回滚原因的清晰描述。"
+    pull_requests:
+      title: "Pull Request"
+      description: "请以草稿模式提交 pull request。准备好接受 review 后，再取消草稿状态。不要 force-push，那只会带来额外的工作。"
+  documentation:
+    title: "文档"
+    description: "文档是每个软件中都被低估的部分。欢迎并鼓励添加任何形式的澄清、示例或改进。编写文档的人是开源和闭源软件中默默无闻的英雄。"
+  examples:
+    title: "示例"
+    description: "对于示例，请记住我们不想给任何 API 造成过重负载。不要使用高负载任务，不要使用非公开的 API。示例应当能够运行且不会伤害任何人，包括第三方。"
+
+license:
+  meta:
+    title: "许可证"
+    description: "@idrinth-api-bench/framework 框架基于 MIT 许可证提供"
+
+autowiring:
+  meta:
+    title: "自动注入 | 用法"
+    description: "@idrinth-api-bench/framework 框架可以将环境变量自动注入到路由定义中"
+  title: "自动注入路由参数"
+  limitations: "注释类型始终优先于默认值类型。如果两者不匹配，可能会得到奇怪的结果。遗憾的是，有几件事无法做到。"
+  conversion: "如果有默认值可供推断类型，或者在参数前添加了类似 /* boolean */ 的注释，类型就会被自动应用。"
+  parameters: "所包含函数的参数会用对应名称的环境变量值填充（aBc -> A_BC）。"
+  limitation:
+    title: "限制"
+    constants: "不要使用常量作为默认值，它们无法被正确分析，并且会抛出错误。"
+    objects: "不要使用数组或对象作为默认值，它们无法被自动注入。"
+    destructuring: "不支持解构。"
+    mixed: "默认值类型与参数类型不一致。"
+  example:
+    title: "示例"
+    description: "这里我们将三个环境变量自动注入为字符串，以便轻松复用该路由。"
+
+middlewares:
+  meta:
+    title: "中间件 | 用法"
+    description: "@idrinth-api-bench/framework 框架提供默认中间件，并允许使用自定义中间件"
+  title: "中间件"
+  description: "中间件使用绝对文件路径加载。以下字符会用于展开简写形式："
+  provided:
+    title: "内置中间件"
+    key: "使用以下字符串来引入中间件："
+    pre: "预处理步骤"
+    post: "后处理与校验步骤"
+    encoding:
+      title: "JSON 与表单编码"
+      description: "该中间件会自动编码请求体（JSON 或表单数据），并设置正确的 Content-Type 请求头。它是在发送 HTTP 请求前的一个快速预处理步骤。"
+      pre: "此处会检查 request.autohandle 字段是否设置为 'JSON' 或 'form'。如果是 JSON，则将 Content-Type 设置为 application/json；如果是 form，则将 Content-Type 设置为 application/x-www-form-urlencoded。如果没有 autohandle，则会原样发送请求。"
+      post: "这是一个空操作（no-op），不执行任何功能。"
+    access:
+      title: "访问令牌处理"
+      description: "该中间件处理 bearer 令牌，包括获取 JWT 并将其设置到常见的响应结构中。"
+      pre: "如果存在访问令牌，则将其作为 Bearer Token 添加。"
+      post: "尝试从 JSON 响应中获取访问令牌。它包含多个回退方案，以覆盖常见的命名方式，例如 'access'、'access-token' 和 'access_token'、'refresh'、'refresh-token' 和 'refresh_token'。"
+    csrf:
+      title: "CSRF 请求头处理"
+      description: "该中间件以常见方式处理跨站请求伪造（CSRF）令牌。"
+      pre: "如果已获取到任何 CSRF 数据，则会自动添加 CSRF 请求头。"
+      post: "尝试从响应中获取新的 CSRF 令牌。由于各实现差异很大，可能无法覆盖所有情况。"
+    2xx:
+      title: "状态码 2xx 检查"
+      description: "该中间件校验 HTTP 响应的状态码是否在 200-299 范围内（成功响应）。它充当质量关卡，确保你的应用只处理成功的 API 响应。"
+      pre: "这是一个空操作（no-op），不执行任何功能。"
+      post: "如果响应的状态码未定义、小于 200 或大于 299，则判定为失败。"
+    403:
+      title: "状态码 403 检查"
+      description: "这是一个专用中间件，用于验证状态码为 403 的响应。"
+      pre: "这是一个空操作（no-op），不执行任何功能。"
+      post: "验证响应状态是否恰好为 403（Forbidden）；如果响应缺少状态码或状态码不是 403，则抛出描述性错误。"
+    404:
+      title: "状态码 404 检查"
+      description: "这是一个专用中间件，用于验证状态码为 404 的响应。"
+      pre: "这是一个空操作（no-op），不执行任何功能。"
+      post: "验证响应状态是否恰好为 404（Not Found）；如果响应缺少状态码或状态码不是 404，则抛出描述性错误。"
+    user-agent:
+      title: "User-Agent"
+      description: "该中间件设置合理的 user agent 字符串，便于在日志中过滤。"
+      pre: "会根据所用的项目版本和框架版本添加 user agent 字符串。它不会覆盖已有的 User-Agent 请求头。"
+      post: "这是一个空操作（no-op），不执行任何功能。"
+    cookies:
+      title: "Cookie"
+      description: "该中间件处理通过请求头发送的 cookie。"
+      pre: "将已存储的所有 cookie 添加到请求中，同时保留请求中已有的 cookie（不覆盖）。"
+      post: "该函数从成功的响应中获取所有可用的 cookie，并用新值更新 cookie 存储。"
+    json:
+      title: "JSON 校验器"
+      description: "该校验器检查响应头和响应体是否为有效的 JSON。"
+      pre: "这是一个空操作（no-op），不执行任何功能。"
+      post: "确认 Content-Type 请求头是否存在，校验其是否匹配 application/json（不区分大小写）；如果没有返回 JSON，则判定为失败。"
+    xml:
+      title: "XML 校验器"
+      description: "该校验器检查响应头和响应体内容是否为有效的 XML。"
+      pre: "这是一个空操作（no-op），不执行任何功能。"
+      post: "确认 Content-Type 请求头是否存在，校验其中是否包含 /xml（不区分大小写），支持 'application/xml'、'text/xml' 和 'application/atom+xml' 等变体。如果没有返回 XML，则判定为失败。"
+    silent-server-validator:
+      title: "silent-server-validator"
+      description: "该中间件尝试检测信息泄露，帮助服务器保持更安全的状态。"
+      pre: "这是一个空操作（no-op），不执行任何功能。"
+      post: "检查服务器是否泄露了自身信息（例如 Apache、nginx、IIS 等）或服务端使用的语言（例如 PHP、Express、ASP.NET 等）；如果有泄露，则判定为失败。"
+    success-check:
+      title: "检查响应是否成功"
+      description: "该中间件假定响应是符合常见标准的、包含布尔值或字符串状态的 JSON。"
+      pre: "这是一个空操作（no-op），不执行任何功能。"
+      post: "如果缺少 success 字段或其值不是已知的肯定值，则判定为失败。"
+    failure-check:
+      title: "检查响应是否失败"
+      description: "该中间件假定响应是符合常见标准的、包含布尔值或字符串状态的 JSON。"
+      pre: "这是一个空操作（no-op），不执行任何功能。"
+      post: "如果缺少 success 字段或其值不是已知的否定值，则判定为失败。"
+  custom:
+    title: "自定义中间件"
+    description: "对于自定义中间件，请实现以下接口。Prepare 在发送请求前调用，process 在请求后调用。如果 process 中抛出错误，则跳过后续所有校验。"
+
+results:
+  meta:
+    title: "结果 | 用法"
+    description: "@idrinth-api-bench/framework 框架提供默认结果处理器，并允许添加自定义结果处理器"
+  title: "结果"
+  description: "默认会提供所有可能的结果格式。文件会创建在应用根目录中，但可以通过编程方式覆盖。"
+  csv:
+    description: "提供一个文件，可以方便地用 Excel 打开或以编程方式处理。"
+  html:
+    description: "提供一个简单的 HTML 文件，例如可以通过电子邮件发送。"
+  cli:
+    description: "在命令行中提供一个小表格，显示大部分数据。"
+  json:
+    description: "提供一个便于其他软件处理的文件。默认不会为了可读性而进行格式化。"
+  xray:
+    title: "Jira 上的 XRay"
+    description: "我们提供两个 XRay 处理器，可通过环境变量启用。如果没有设置所有环境变量，则会跳过相应的报告。"
+    shared: "两个提供方都需要设置 XRAY_ENDPOINT 和 XRAY_TEST_PLAN_KEY。前者指向你的 Jira 根 URL，后者是测试计划的确切 ID，例如 TEST-123。"
+    cloud: "如果托管在云端，还需要 XRAY_CLIENT_ID 和 XRAY_CLIENT_SECRET 才能登录。"
+    onpremise: "如果是本地部署，请改为通过 XRAY_USER_NAME 和 XRAY_PASSWORD 提供登录数据。"
+    limitations: "确保路由 ID 中的测试 ID 以井号开头，例如 #TEST-876。不遵循此格式可能导致错误或在 XRay 处理过程中无法识别测试 ID。"
+  custom:
+    title: "自定义结果"
+    description: "在以编程方式访问框架时，可以在配置中提供自定义报告器实例。在所有结果修改器处理完结果后，会用完整结果调用它。"
+
+usage:
+  meta:
+    title: "用法"
+    description: "@idrinth-api-bench/framework 框架的基本用法信息"
+  title: "用法"
+  binaries:
+    title: "二进制命令"
+    description: "以下二进制命令可以通过 package.json 中的脚本使用。"
+  programmatically:
+    title: "编程方式"
+    description: "基本上就是引入 main/include main，并向 executor 方法提供所需参数。定义在 src/routes 目录中的 before、before_task、before_each、main、after_each、after_task 和 after 任务会自动填充由 executor 处理的 Job。只有在未向函数提供任务时才会自动填充。"
+
+logging:
+  meta:
+    title: "日志 | 用法"
+    description: "@idrinth-api-bench/framework 框架的日志用法与支持信息"
+  title: "日志"
+  description: "任何实现了该接口或拥有包装器的日志库都可以使用。我们提供了 pino 和 winston 的包装器。"
+  used:
+    title: "使用的日志级别"
+    description: "大多数日志条目为 debug 级别，主要步骤写入 info 级别。目前尚未使用 trace，但将来可能会用于打印详细参数。"
+  custom:
+    title: "自定义日志器"
+    final: "为方便使用，我们还提供了一个包装器，只需实现一个 log 方法即可。"
+    description: "你可以实现下面的日志器接口，并在已提供的日志器之外使用任何你需要的日志库。"
+
+storage:
+  meta:
+    title: "存储 | 用法"
+    description: "关于所提供的 MySQL 存储以及如何为 @idrinth-api-bench/framework 创建自定义存储实现的信息"
+  title: "存储"
+  description: "存储类会保存每次运行完成的集合。默认不存储任何内容，但为有需要的用户提供了 MySQL 存储。"
+  experimental:
+    title: "实验性功能"
+    description: "从 2.8.0 开始，我们为 MSSQL 和 Postgres 提供实验性存储支持。这些实现尚未经过充分测试。"
+  custom:
+    title: "自定义存储"
+    description: "要提供自定义存储，请实现下面的接口。每个任务会调用一次该方法。"
+
+routes:
+  meta:
+    title: "路由 | 用法"
+    description: "关于如何使用 @idrinth-api-bench/framework 框架创建测试路由定义的信息"
+  title: "路由"
+  description: "路由以配置对象的形式构建，必须使用默认导出或通过 module.exports 提供，并且放在 JavaScript 文件中。该对象会被包装在函数中，以便注入环境变量，示例见下文。"
+  example:
+    title: "示例"
+    description: "下面的代码定义了一个使用 GET 请求环境变量中 URL 的请求。"
+    middleware: "要应用中间件，请像示例中那样添加 pre 和 post 属性，然后传入要执行的中间件函数。"
+
+quick-start:
+  meta:
+    title: "快速开始"
+    description: "通过几个步骤快速创建并运行一个 api-bench 项目。"
+  title: "@idrinth-api-bench/framework 快速开始"
+  description: "上手这个框架并不困难。按照下面几个步骤操作，几分钟内你就能运行第一个测试用例。"
+  step1:
+    title: "环境要求"
+    description: "确保已安装受支持的 Node.js 版本，即最近两个主要版本之一。始终推荐使用最新的长期支持（LTS）版本。"
+  step2:
+    title: "安装配置"
+    description: "运行创建命令，在当前工作目录下的文件夹中创建一个新的基准测试项目："
+    result: "你的项目现在已经具有必要的文件夹结构，可以进行进一步的自定义。"
+  step3:
+    title: "创建用例"
+    description: "进入新创建的项目，在 src/routes/main/first-test.ts 创建一个新文件，并填入以下示例内容："
+    result: "这将测试 main 中的 URL 是否返回 2xx 状态码，并在请求中发送 user agent。"
+  step4:
+    title: "首次运行"
+    description: "使用以下命令可以对一个公开测试 API 运行示例，查看实际效果。请不要尝试制造服务拒绝场景，并保持较低的线程数。制造服务拒绝场景可能导致机器或网络资源对预期用户不可用。"
+  step5:
+    title: "创建自己的路由"
+    description: "创建一个小型的自定义路由。使用该框架的大部分工作都是创建路由，因此这会让你了解它能有多快完成。如需帮助，请参考“用法”部分。"
+    result: "现在你已经了解了如何使用 iab，接下来就用它做些有意义的事情吧！"
+
+loader:
+  wait: "正在为你加载最新内容，请稍候。"
+  offline: "请先联网，然后刷新页面。"
+  reload: "内容已发生变化，页面即将为你重新加载。"
+
+tools:
+  meta:
+    title: "工具"
+    description: "这些是我们用来为你带来价值的主要工具。"
+  title: "我们使用的工具"
+  description: "这些是我们正在使用的主要工具，它们为你带来价值，并帮助我们更好地开发。"
+  typescript: "TypeScript 是我们所有项目使用的基础语言。相比纯 JavaScript，我们选择它是因为它能够更早地发现错误。"
+  react: "React 是本网站使用的框架。它让我们能够编写可复用的代码，并拥有简单的文档流程。"
+  svelte: "Svelte 用于历史网站，这是一个展示历史运行数据并以图形方式进行对比的工具。"
+  fastify: "Fastify 用于历史微服务，这是一个访问已存储历史运行数据的工具。"
+  docker: "我们提供多个 Docker 镜像，用于持续集成和托管历史组件。"
+  eslint: "ESLint 是我们持续集成的核心。它用于防止我们编写不良代码或不遵循标准的代码。"
+  chai: "Chai 是我们所有库和项目部分使用的默认测试工具之一。"
+  mocha: "Mocha 是我们所有库和项目部分使用的默认测试工具之一。"
+  cypress: "Cypress 是我们所有库和项目部分使用的默认测试工具之一。"
+  stylelint: "Stylelint 是我们编写样式时确保不出现太多问题的首选工具。"
+  markmap-render: "Markmap 是我们构建思维导图的基础，它作为绘图组件使用。"
+  vue: "Vue 为用于在本地运行框架测试的桌面客户端提供支持。"
+  electron: "Electron 为用于在本地运行框架测试的桌面客户端提供支持。"
+  express: "Express 用于我们的网站部署工具。"
+
+command:
+  or: "或"
+  deprecated: "此命令已弃用。"
+  cli: "可通过 CLI 包 @idrinth-api-bench/cli 和框架使用。"
+  iabmp:
+    description: "在当前工作目录下的某个目录中创建新的基准测试项目"
+    arg_1: "参数 1：项目名称（默认：benchmark）"
+  iabgfoa:
+    description: "根据当前工作目录中项目的 OpenApi 文档生成测试骨架"
+    arg_1: "参数 1：OpenApi 文档路径"
+  iabgfh:
+    description: "根据当前工作目录中项目的 HAR 文档生成测试骨架"
+    arg_1: "参数 1：HAR 文档路径"
+  iabgfc:
+    description: "根据当前工作目录中项目的 CURL 命令生成测试骨架"
+    arg_1: "参数 1：要测试的 URL"
+  iab:
+    description: "该命令将在 3.0.0 中取代所有其他命令，提供更合理的接口，并从 2.8.0 开始可用"
+    arg_1: "运行基准测试，所有选项均为可选。"
+    arg_2: "运行内容测试/集成测试，所有选项均为可选。"
+    arg_3: "运行路由验证，所有选项均为可选。"
+    arg_4: "运行负载测试，所有选项均为可选。"
+    arg_5: "运行基准测试，所有选项均为可选。"
+    arg_6: "按指定秒数运行压力测试，所有选项均为可选。"
+
+cookie-consent:
+  title: "我们使用 Cookie"
+  open: "设置"
+  description: "我们使用 Cookie 来确保你在本网站获得最佳体验。"
+  accept: "接受"
+  decline: "拒绝"
+  custom: "按所选设置"
+  service:
+    calendar:
+      title: "Calendar.online"
+      description: "我们会自动加载活动日历，以减少你的点击操作。"
+    tracking:
+      title: "Matomo 跟踪"
+      description: "我们会通过 tracking.bjoern-buettner.me 跟踪你的访问，以改进我们的内容。"
+    youtube:
+      title: "YouTube"
+      description: "我们会从 www.youtube-nocookie.com 加载视频，以便直接在网站上播放。"
+
+general:
+  language-switch: "语言切换"
+  more: "更多内容"
+
+languages:
+  en: "English"
+  fr: "Français"
+  it: "Italiano"
+  de: "Deutsch"
+  es: "Español"
+  ar: "العربية"
+  zh: "简体中文"
